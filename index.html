@@ -1,0 +1,685 @@
+<!doctype html>
+<html lang="en" data-motion="on">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Muhammad Arham Khan — Site Reliability Engineer</title>
+  <meta name="description" content="Portfolio of Muhammad Arham Khan, Site Reliability Engineer at iVolve Technologies. Security, private cloud, Kubernetes, observability, storage, and collaboration systems — kept awake in production.">
+  <meta name="author" content="Muhammad Arham Khan">
+  <meta name="theme-color" content="#131313">
+  <link rel="canonical" href="https://m-arham-khan.github.io/marhamkhan/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Muhammad Arham Khan — I keep complex systems awake.">
+  <meta property="og:description" content="A reliability arcade drawn like MS Paint and rendered in 3D. Explore the systems I run in production: edge security, private cloud, Kubernetes, observability, mail, and disaster recovery.">
+  <meta property="og:url" content="https://m-arham-khan.github.io/marhamkhan/">
+  <meta property="og:image" content="https://m-arham-khan.github.io/marhamkhan/assets/og-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Muhammad Arham Khan — Site Reliability Engineer">
+  <meta name="twitter:description" content="A reliability arcade drawn like MS Paint and rendered in 3D.">
+  <meta name="twitter:image" content="https://m-arham-khan.github.io/marhamkhan/assets/og-card.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23131313'/%3E%3Crect x='6' y='6' width='52' height='52' fill='%23C8F23F'/%3E%3Cpath d='M14 46 24 18h8l10 28h-8l-2-6H24l-2 6zm12-13h5l-2.5-8z' fill='%23131313'/%3E%3Cpath d='M42 18h8v13l8 15h-8l-4-8-4 8h-8l8-15z' fill='%232447FF' stroke='%23131313' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/archivo-black.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Muhammad Arham Khan",
+    "jobTitle": "Site Reliability Engineer",
+    "url": "https://m-arham-khan.github.io/marhamkhan/",
+    "worksFor": { "@type": "Organization", "name": "iVolve Technologies" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "NED University of Engineering & Technology" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Karachi", "addressCountry": "PK" },
+    "knowsAbout": ["Site Reliability Engineering", "Network Security", "Kubernetes", "OpenStack", "Ceph", "Observability"],
+    "sameAs": ["https://github.com/M-Arham-Khan"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#work">Skip to selected work</a>
+
+  <div class="osbar" aria-hidden="true">
+    <div class="osbar__left">
+      <span class="osbar__brand">UPTIME.EXE</span>
+      <span class="osbar__path">C:\users\arham\portfolio\index.html</span>
+    </div>
+    <div class="osbar__right">
+      <span class="osbar__clock" id="osClock">KHI 00:00</span>
+      <span class="osbar__status"><i></i> ALL SYSTEMS NOMINAL</span>
+    </div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="#top" aria-label="Arham Khan, back to top">
+      <span class="brand__mark" aria-hidden="true">AK</span>
+      <span class="brand__text">
+        <strong>ARHAM KHAN</strong>
+        <small>SITE RELIABILITY ENGINEER</small>
+      </span>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Primary">
+      <a class="nav-link" href="#work"><span>01</span> Work</a>
+      <a class="nav-link" href="#stack"><span>02</span> Toolbox</a>
+      <a class="nav-link" href="#log"><span>03</span> Log</a>
+      <a class="nav-link" href="#contact"><span>04</span> Contact</a>
+    </nav>
+
+    <div class="header__actions">
+      <button class="motion-toggle" id="motionToggle" type="button" aria-pressed="true" title="Pause or play background motion">
+        <span class="motion-toggle__dot" aria-hidden="true"></span>
+        <span>MOTION <b id="motionState">ON</b></span>
+      </button>
+      <a class="btn btn--small btn--ink" href="assets/docs/Muhammad-Arham-Khan-Resume.pdf" download>Résumé <span aria-hidden="true">↓</span></a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mobileNav">MENU</button>
+    </div>
+    <span class="scroll-progress" id="progressBar" aria-hidden="true"></span>
+  </header>
+
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile primary" hidden>
+    <a href="#work"><span>01</span> Work</a>
+    <a href="#stack"><span>02</span> Toolbox</a>
+    <a href="#log"><span>03</span> Log</a>
+    <a href="#contact"><span>04</span> Contact</a>
+    <a href="assets/docs/Muhammad-Arham-Khan-Resume.pdf" download><span>PDF</span> Download résumé</a>
+  </nav>
+
+  <main>
+    <!-- ─────────────────────────────── HERO ─────────────────────────────── -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow">
+            <span class="eyebrow__pill">SRE</span>
+            <span>Karachi, PK</span>
+            <span class="eyebrow__sep" aria-hidden="true">✦</span>
+            <span>Production since 2023</span>
+          </p>
+
+          <h1 class="hero__title" id="hero-title">
+            <span class="hero__line">I KEEP</span>
+            <span class="hero__line"><span class="paint-swipe">COMPLEX</span></span>
+            <span class="hero__line">SYSTEMS</span>
+            <span class="hero__line hero__line--awake">AWAKE<svg class="scribble" viewBox="0 0 230 22" preserveAspectRatio="none" aria-hidden="true"><path d="M4 13c28-11 45 9 75-2s41-9 65 1 47 7 82-8" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/></svg><span class="hero__period">.</span></span>
+          </h1>
+
+          <p class="hero__lede">
+            I’m <strong>Muhammad Arham Khan</strong>, a Site Reliability Engineer at iVolve Technologies. I turn fragile infrastructure into secure, observable, boring-on-purpose platforms.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#work">Explore the work <span aria-hidden="true">↓</span></a>
+            <button class="btn btn--ghost" id="openRigBtn" type="button"><span class="play-tri" aria-hidden="true">▶</span> Play with the rig</button>
+          </div>
+
+          <dl class="hero__stats" aria-label="Quick facts">
+            <div>
+              <dt>3+ yrs</dt>
+              <dd>keeping production alive</dd>
+            </div>
+            <div>
+              <dt>6</dt>
+              <dd>firewall platforms run</dd>
+            </div>
+            <div>
+              <dt>1 job</dt>
+              <dd>make uptime uneventful</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero__visual">
+          <span class="hero__spark" aria-hidden="true">✦</span>
+
+          <div class="rig-backdrop" id="rigBackdrop" data-close-rig></div>
+
+          <div class="paint-window" id="paintWindow">
+            <div class="paint-window__bar">
+              <span class="paint-window__icon" aria-hidden="true">
+                <svg viewBox="0 0 16 16" width="16" height="16"><rect x="1" y="2" width="14" height="12" fill="#F6F1E3" stroke="#131313" stroke-width="1.5"/><rect x="3" y="4" width="4" height="4" fill="#2447FF"/><rect x="9" y="4" width="4" height="4" fill="#FF6D9B"/><rect x="3" y="9" width="4" height="3" fill="#C8F23F"/><rect x="9" y="9" width="4" height="3" fill="#FFD43B"/></svg>
+              </span>
+              <span class="paint-window__title">Reliability_Rig.bmp — Paint</span>
+              <span class="paint-window__meta">3D · WebGL</span>
+              <span class="paint-window__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+
+            <div class="stage" id="rigStage" role="group" aria-label="Interactive 3D Reliability Rig">
+              <div class="stage__blob" aria-hidden="true"></div>
+              <div class="stage__grid" aria-hidden="true"></div>
+
+              <div class="stage__fallback" id="rigFallback">
+                <svg viewBox="0 0 640 500" role="img" aria-label="A pixel-art illustration of a floating reliability rig with a monitor, shield, cloud, containers, storage, and an envelope.">
+                  <path d="M64 280C42 154 186 48 346 62c166 14 272 128 246 270-26 138-188 154-350 128C130 440 86 402 64 280Z" fill="var(--accent)" stroke="#131313" stroke-width="6" stroke-linejoin="round"/>
+                  <path d="M116 236c10-8 14-24 34-24 8-20 28-28 48-22 16-22 52-20 62 4 24-4 40 10 44 28 22 0 32 14 34 28H108c0-8 2-14 8-14Z" fill="#FFFDF6" stroke="#131313" stroke-width="6" stroke-linejoin="round"/>
+                  <path d="M410 152l10 22 24 4-18 16 4 24-20-12-22 12 4-24-18-16 24-4Z" fill="var(--blue)" stroke="#131313" stroke-width="5" stroke-linejoin="round"/>
+                  <ellipse cx="320" cy="458" rx="228" ry="26" fill="#131313" opacity=".16"/>
+                  <path d="M74 388 320 444 566 388 566 416 320 472 74 416Z" fill="var(--blue)" stroke="#131313" stroke-width="6" stroke-linejoin="round"/>
+                  <path d="M320 444 566 388 566 416 320 472Z" fill="var(--cyan)" stroke="#131313" stroke-width="6" stroke-linejoin="round"/>
+                  <path d="M320 330 570 386 320 444 70 386Z" fill="var(--accent)" stroke="#131313" stroke-width="6" stroke-linejoin="round"/>
+                  <path d="M113 353 244 383M191 330l115 27M256 411l73-17M398 354l66 14M404 405l91-21" fill="none" stroke="#131313" stroke-width="3" opacity=".22"/>
+
+                  <!-- core: servers + CRT monitor -->
+                  <g stroke="#131313" stroke-width="6" stroke-linejoin="round">
+                    <rect x="276" y="330" width="90" height="26" fill="#F6F1E3"/>
+                    <rect x="276" y="356" width="90" height="26" fill="var(--cyan)"/>
+                    <rect x="276" y="382" width="90" height="26" fill="var(--blue)"/>
+                    <rect x="292" y="338" width="12" height="8" fill="var(--accent)"/>
+                    <rect x="310" y="338" width="12" height="8" fill="var(--pink)"/>
+                    <rect x="292" y="364" width="12" height="8" fill="#F6F1E3"/>
+                    <rect x="310" y="364" width="12" height="8" fill="var(--accent)"/>
+                    <rect x="292" y="390" width="12" height="8" fill="var(--yellow)"/>
+                    <rect x="310" y="390" width="12" height="8" fill="#F6F1E3"/>
+                    <rect x="246" y="234" width="150" height="104" rx="6" fill="#F6F1E3"/>
+                    <rect x="261" y="249" width="120" height="70" fill="#131313"/>
+                    <rect x="298" y="338" width="44" height="14" fill="#131313"/>
+                  </g>
+                  <text x="270" y="265" font-family="monospace" font-size="10" font-weight="700" fill="var(--accent)">UPTIME.EXE</text>
+                  <path d="M266 294h20l7-14 9 26 9-34 9 30 7-10h34l8-18 9 28 8-16h16" fill="none" stroke="var(--accent)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+                  <rect x="268" y="304" width="34" height="6" fill="var(--pink)"/>
+                  <rect x="308" y="304" width="20" height="6" fill="var(--cyan)"/>
+
+                  <!-- left: shield -->
+                  <g stroke="#131313" stroke-width="6" stroke-linejoin="round">
+                    <path d="M100 262h44v22h14v36h-12v18h-16v14h-16v-14H98v-18H86v-36h14Z" fill="var(--blue)"/>
+                    <path d="m85 313 24 13 42-35" fill="none" stroke="var(--accent)" stroke-width="12" stroke-linecap="square"/>
+                  </g>
+
+                  <!-- right: containers -->
+                  <g stroke="#131313" stroke-width="6" stroke-linejoin="round">
+                    <rect x="430" y="350" width="62" height="48" fill="var(--cyan)"/>
+                    <rect x="492" y="350" width="62" height="48" fill="var(--yellow)"/>
+                    <rect x="461" y="302" width="62" height="48" fill="var(--pink)"/>
+                    <path d="M444 358v32M456 358v32M478 358v32M506 358v32M518 358v32M540 358v32M475 310v32M487 310v32M509 310v32" stroke-width="3" opacity=".55"/>
+                  </g>
+                  <text x="471" y="334" font-family="monospace" font-size="12" font-weight="700" fill="#131313">K8S</text>
+
+                  <!-- front left: ceph discs -->
+                  <g stroke="#131313" stroke-width="6" stroke-linejoin="round">
+                    <rect x="150" y="420" width="90" height="20" rx="10" fill="var(--pink)"/>
+                    <rect x="150" y="402" width="90" height="20" rx="10" fill="var(--cyan)"/>
+                    <rect x="150" y="384" width="90" height="20" rx="10" fill="#F6F1E3"/>
+                    <circle cx="222" cy="430" r="4" fill="var(--accent)" stroke-width="2"/>
+                    <circle cx="222" cy="412" r="4" fill="#131313" stroke-width="2"/>
+                    <circle cx="222" cy="394" r="4" fill="var(--blue)" stroke-width="2"/>
+                  </g>
+
+                  <!-- front right: observe console -->
+                  <g stroke="#131313" stroke-width="6" stroke-linejoin="round">
+                    <rect x="408" y="398" width="94" height="48" rx="4" fill="#F6F1E3"/>
+                    <rect x="420" y="408" width="70" height="28" fill="#131313"/>
+                    <rect x="447" y="446" width="16" height="10" fill="#131313"/>
+                  </g>
+                  <rect x="428" y="424" width="9" height="12" fill="var(--pink)"/>
+                  <rect x="442" y="416" width="9" height="20" fill="var(--accent)"/>
+                  <rect x="456" y="420" width="9" height="16" fill="var(--cyan)"/>
+                  <rect x="470" y="412" width="9" height="24" fill="var(--yellow)"/>
+
+                  <!-- mail envelope -->
+                  <g stroke="#131313" stroke-width="6" stroke-linejoin="round">
+                    <rect x="462" y="176" width="94" height="62" fill="#FFFDF6"/>
+                    <path d="m462 176 47 34 47-34" fill="none"/>
+                    <rect x="500" y="206" width="16" height="16" fill="var(--pink)" stroke-width="4"/>
+                  </g>
+
+                  <!-- sparkles -->
+                  <path d="M58 182h12v12h12v12H70v12H58v-12H46v-12h12Z" fill="#FFFDF6" stroke="#131313" stroke-width="5" stroke-linejoin="round"/>
+                  <g fill="#131313">
+                    <rect x="574" y="246" width="10" height="10"/><rect x="564" y="256" width="10" height="10"/><rect x="584" y="256" width="10" height="10"/><rect x="574" y="266" width="10" height="10"/>
+                    <rect x="36" y="116" width="8" height="8"/><rect x="28" y="124" width="8" height="8"/><rect x="44" y="124" width="8" height="8"/><rect x="36" y="132" width="8" height="8"/>
+                    <rect x="598" y="182" width="8" height="8"/>
+                  </g>
+                </svg>
+              </div>
+
+              <canvas id="rigCanvas" aria-hidden="true"></canvas>
+
+              <div class="stage__loader" id="rigLoader" role="status" aria-live="polite">
+                <span class="stage__loader-icon" aria-hidden="true"></span>
+                <span id="rigLoaderText">Booting the reliability rig…</span>
+              </div>
+
+              <div class="hotspots" id="hotspots" aria-label="Systems in the rig">
+                <button class="hotspot" type="button" data-file="edge"><span class="hotspot__dot" aria-hidden="true"></span><span class="hotspot__label">EDGE</span></button>
+                <button class="hotspot" type="button" data-file="cloud"><span class="hotspot__dot" aria-hidden="true"></span><span class="hotspot__label">CLOUD</span></button>
+                <button class="hotspot" type="button" data-file="containers"><span class="hotspot__dot" aria-hidden="true"></span><span class="hotspot__label">K8S</span></button>
+                <button class="hotspot" type="button" data-file="observe"><span class="hotspot__dot" aria-hidden="true"></span><span class="hotspot__label">OBSERVE</span></button>
+                <button class="hotspot" type="button" data-file="comms"><span class="hotspot__dot" aria-hidden="true"></span><span class="hotspot__label">MAIL</span></button>
+                <button class="hotspot" type="button" data-file="dr"><span class="hotspot__dot" aria-hidden="true"></span><span class="hotspot__label">CEPH</span></button>
+              </div>
+
+              <div class="paint-tools" role="toolbar" aria-label="Reliability Rig tools">
+                <button class="tool" type="button" data-tool="reset" aria-label="Reset camera" title="Reset camera">
+                  <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2h3v2h2v2h2v2h3v3h3v3h-4v4H9v-2H6v2H3v-4H2V7h2V2z"/></svg>
+                </button>
+                <button class="tool" type="button" data-tool="palette" aria-label="Recolor the scene" title="Recolor the scene">
+                  <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3h8v2h2v2h2v7h-2v2h-2v2H4v-2H2V8h2V5h2V3zm3 4H7v2h2V7zm5 0h-2v2h2V7zm-7 4H5v2h2v-2zm10-4h-2v6h-2v2h4v-2h2V9h-2V7zm-4 5H9v2h4v-2z"/></svg>
+                </button>
+                <button class="tool" type="button" data-tool="explode" aria-label="Explode the rig into layers" aria-pressed="false" title="Explode view">
+                  <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 2h6v2H4v4H2V2zm10 0h6v6h-2V4h-4V2zM2 12h2v4h4v2H2v-6zm14 0h2v6h-6v-2h4v-4zM8 8h4v4H8V8z"/></svg>
+                </button>
+                <button class="tool" type="button" data-tool="blueprint" aria-label="Toggle blueprint mode" aria-pressed="false" title="Blueprint mode">
+                  <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M13 1h4v4l-9 9H5v-3l8-8V1zM3 15h4v2H3v-2zm8-11h2v2h-2V4zM6 8l2 2-2 2-2-2 2-2zm7 4 2 2-2 2-2-2 2-2z"/></svg>
+                </button>
+              </div>
+
+              <button class="stage__close" id="closeRigBtn" type="button" hidden>CLOSE RIG <span aria-hidden="true">✕</span></button>
+
+              <div class="stage__hud">
+                <span class="hud-flag" id="hudFlag">RECOLOR: LIME</span>
+                <span class="hud-hint" id="sceneHelp">Drag to orbit · click a part to inspect · double-click to reset</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="rig-sticker rig-sticker--paint" aria-hidden="true">
+            <span>100%</span>
+            <small>HAND-BUILT PIXELS</small>
+          </div>
+          <div class="rig-sticker rig-sticker--code" aria-hidden="true">
+            <span class="rig-sticker__arrow">↖</span>
+            <small>NOT A TEMPLATE</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────────── TICKER ─────────────────────────────── -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>UPTIME IS A FEATURE</span><i>✦</i><span>SECURITY IS A HABIT</span><i>✦</i><span>BORING IS BEAUTIFUL</span><i>✦</i><span>IF IT PAGES, IT GETS FIXED</span><i>✦</i>
+        <span>UPTIME IS A FEATURE</span><i>✦</i><span>SECURITY IS A HABIT</span><i>✦</i><span>BORING IS BEAUTIFUL</span><i>✦</i><span>IF IT PAGES, IT GETS FIXED</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ─────────────────────────────── WORK ─────────────────────────────── -->
+    <section class="section work" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <div class="section-head__title">
+            <p class="section-kicker"><span>01</span> SELECTED SYSTEMS</p>
+            <h2 id="work-title">SIX SYSTEMS.<br><span class="text-blue">ONE UPTIME MINDSET.</span></h2>
+          </div>
+          <div class="section-head__aside">
+            <p>Not a logo wall. These are the areas I’ve deployed, hardened, watched, and fixed in production at <strong>iVolve Technologies</strong>.</p>
+            <p class="section-head__hint"><span aria-hidden="true">↳</span> Open any file for the full scope.</p>
+          </div>
+        </header>
+
+        <div class="file-grid">
+          <article class="file-card file-card--wide file-card--edge" data-reveal>
+            <div class="file-card__canvas">
+              <canvas class="pixel-art" data-art="edge" width="160" height="96" aria-hidden="true"></canvas>
+              <span class="file-card__tag">FILE 01 / EDGE</span>
+              <span class="file-card__badge">6 PLATFORMS</span>
+            </div>
+            <div class="file-card__body">
+              <p class="file-card__meta"><span>NETWORK SECURITY</span><span>PRODUCTION</span></p>
+              <h3>Six firewalls. One security posture.</h3>
+              <p>I run the edge across pfSense, OPNsense, FortiGate, Sophos, Cisco ASA, and Palo Alto — then layer WAF, NAT, policy, and IPsec VPNs on top.</p>
+              <div class="file-card__footer">
+                <ul class="tag-list" aria-label="Tools used">
+                  <li>FortiWAF</li><li>IPsec</li><li>Wazuh</li>
+                </ul>
+                <button class="text-link" type="button" data-file="edge">Open case file <span aria-hidden="true">→</span></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="file-card file-card--narrow file-card--cloud" data-reveal>
+            <div class="file-card__canvas">
+              <canvas class="pixel-art" data-art="cloud" width="160" height="96" aria-hidden="true"></canvas>
+              <span class="file-card__tag">FILE 02 / CLOUD</span>
+            </div>
+            <div class="file-card__body">
+              <p class="file-card__meta"><span>VIRTUALIZATION</span><span>PRIVATE CLOUD</span></p>
+              <h3>Private cloud, rebuilt without breaking the network.</h3>
+              <p>VMware, RHV, KVM, Proxmox, and OpenStack — including the software-defined network underneath.</p>
+              <div class="file-card__footer">
+                <ul class="tag-list" aria-label="Tools used">
+                  <li>NSX</li><li>OpenStack</li>
+                </ul>
+                <button class="text-link" type="button" data-file="cloud">Open case file <span aria-hidden="true">→</span></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="file-card file-card--narrow file-card--containers" data-reveal>
+            <div class="file-card__canvas">
+              <canvas class="pixel-art" data-art="containers" width="160" height="96" aria-hidden="true"></canvas>
+              <span class="file-card__tag">FILE 03 / K8S</span>
+            </div>
+            <div class="file-card__body">
+              <p class="file-card__meta"><span>CONTAINERS</span><span>DEVSECOPS</span></p>
+              <h3>Kubernetes that ships safely.</h3>
+              <p>OpenShift, OKD, and Kubernetes clusters wired to a pipeline that checks code before production does.</p>
+              <div class="file-card__footer">
+                <ul class="tag-list" aria-label="Tools used">
+                  <li>OpenShift</li><li>ArgoCD</li><li>Trivy</li>
+                </ul>
+                <button class="text-link" type="button" data-file="containers">Open case file <span aria-hidden="true">→</span></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="file-card file-card--wide file-card--observe" data-reveal>
+            <div class="file-card__canvas">
+              <canvas class="pixel-art" data-art="observe" width="160" height="96" aria-hidden="true"></canvas>
+              <span class="file-card__tag">FILE 04 / OBSERVE</span>
+              <span class="file-card__badge file-card__badge--pink">SIGNALS &gt; NOISE</span>
+            </div>
+            <div class="file-card__body">
+              <p class="file-card__meta"><span>OBSERVABILITY</span><span>ALERTING</span></p>
+              <h3>Signals before the outage.</h3>
+              <p>Metrics, logs, dashboards, alerts, and reports across the stack — with the boring plumbing that sends the right signal to the right queue.</p>
+              <div class="file-card__footer">
+                <ul class="tag-list" aria-label="Tools used">
+                  <li>Prometheus</li><li>Grafana</li><li>Thanos</li><li>Zabbix</li>
+                </ul>
+                <button class="text-link" type="button" data-file="observe">Open case file <span aria-hidden="true">→</span></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="file-card file-card--wide file-card--comms" data-reveal>
+            <div class="file-card__canvas">
+              <canvas class="pixel-art" data-art="comms" width="160" height="96" aria-hidden="true"></canvas>
+              <span class="file-card__tag">FILE 05 / MAIL</span>
+              <span class="file-card__badge file-card__badge--cyan">BUSINESS-CRITICAL</span>
+            </div>
+            <div class="file-card__body">
+              <p class="file-card__meta"><span>IDENTITY &amp; COLLABORATION</span><span>HIGH AVAILABILITY</span></p>
+              <h3>When email is business-critical.</h3>
+              <p>Exchange in a DAG, email threat protection, MFA, anti-spam, and open-source collaboration stacks that keep teams talking.</p>
+              <div class="file-card__footer">
+                <ul class="tag-list" aria-label="Tools used">
+                  <li>Exchange DAG</li><li>Cisco Duo</li><li>Mailcow</li><li>OpenDesk</li>
+                </ul>
+                <button class="text-link" type="button" data-file="comms">Open case file <span aria-hidden="true">→</span></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="file-card file-card--narrow file-card--dr" data-reveal>
+            <div class="file-card__canvas">
+              <canvas class="pixel-art" data-art="dr" width="160" height="96" aria-hidden="true"></canvas>
+              <span class="file-card__tag">FILE 06 / CEPH</span>
+            </div>
+            <div class="file-card__body">
+              <p class="file-card__meta"><span>STORAGE</span><span>DISASTER RECOVERY</span></p>
+              <h3>Backups that actually come back.</h3>
+              <p>Ceph, SAN, Veeam, and HA file services — including multi-site replication for the day everything goes sideways.</p>
+              <div class="file-card__footer">
+                <ul class="tag-list" aria-label="Tools used">
+                  <li>Ceph</li><li>Veeam</li><li>DRBD</li>
+                </ul>
+                <button class="text-link" type="button" data-file="dr">Open case file <span aria-hidden="true">→</span></button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="work__footnote"><span aria-hidden="true">✎</span> Every scope item above comes from my production work at iVolve. The 3D rig and all pixel art on this page are original and hand-coded.</p>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────────── TOOLBOX ─────────────────────────────── -->
+    <section class="section stack" id="stack" aria-labelledby="stack-title">
+      <div class="container">
+        <header class="section-head section-head--dark" data-reveal>
+          <div class="section-head__title">
+            <p class="section-kicker"><span>02</span> THE TOOLBOX</p>
+            <h2 id="stack-title">A VERY FULL<br><span class="text-accent">PAINT PALETTE.</span></h2>
+          </div>
+          <div class="section-head__aside">
+            <p>Three years of production has built a wide toolkit: from the firewall rule at the edge to the disk that holds the backup.</p>
+            <p class="section-head__hint"><span aria-hidden="true">↳</span> Pick a colour. Every tile is a real part of the stack.</p>
+          </div>
+        </header>
+
+        <div class="palette-grid">
+          <article class="skill-tile skill-tile--lime span-6">
+            <header class="skill-tile__head">
+              <span class="skill-tile__swatch" aria-hidden="true"></span>
+              <h3>Edge &amp; Security</h3>
+              <span class="skill-tile__no">01</span>
+            </header>
+            <p class="skill-tile__note">WAF · IPsec VPN · XDR · MFA · incident response</p>
+            <ul class="chip-list">
+              <li>pfSense</li><li>OPNsense</li><li>FortiGate</li><li>FortiWEB</li><li>Sophos XG / XDR</li><li>Cisco ASA</li><li>Palo Alto Networks</li><li>Cloudflare</li><li>Wazuh</li><li>Cisco Duo</li>
+            </ul>
+          </article>
+
+          <article class="skill-tile skill-tile--blue span-6">
+            <header class="skill-tile__head">
+              <span class="skill-tile__swatch" aria-hidden="true"></span>
+              <h3>Virtualization &amp; Private Cloud</h3>
+              <span class="skill-tile__no">02</span>
+            </header>
+            <p class="skill-tile__note">Compute · software-defined networking · bare metal</p>
+            <ul class="chip-list">
+              <li>VMware vCenter / vSphere</li><li>VSS / VDS</li><li>NSX</li><li>Red Hat Virtualization</li><li>KVM</li><li>Proxmox</li><li>OpenStack</li><li>Ironic</li><li>MAAS</li>
+            </ul>
+          </article>
+
+          <article class="skill-tile skill-tile--yellow span-4">
+            <header class="skill-tile__head">
+              <span class="skill-tile__swatch" aria-hidden="true"></span>
+              <h3>Containers &amp; DevOps</h3>
+              <span class="skill-tile__no">03</span>
+            </header>
+            <p class="skill-tile__note">Orchestration · GitOps · secure delivery</p>
+            <ul class="chip-list">
+              <li>Kubernetes</li><li>kubeadm</li><li>k3s</li><li>OpenShift</li><li>OKD (IPI / UPI)</li><li>Docker</li><li>Helm</li><li>Jenkins</li><li>ArgoCD</li><li>SonarQube</li><li>Trivy</li>
+            </ul>
+          </article>
+
+          <article class="skill-tile skill-tile--pink span-4">
+            <header class="skill-tile__head">
+              <span class="skill-tile__swatch" aria-hidden="true"></span>
+              <h3>Observability</h3>
+              <span class="skill-tile__no">04</span>
+            </header>
+            <p class="skill-tile__note">Metrics · logs · alerting · reporting</p>
+            <ul class="chip-list">
+              <li>Prometheus</li><li>Grafana</li><li>Thanos</li><li>Zabbix</li><li>Nagios</li><li>Elasticsearch</li><li>OpenSearch</li><li>Jira Service Management</li>
+            </ul>
+          </article>
+
+          <article class="skill-tile skill-tile--cyan span-4">
+            <header class="skill-tile__head">
+              <span class="skill-tile__swatch" aria-hidden="true"></span>
+              <h3>Data, Storage &amp; DR</h3>
+              <span class="skill-tile__no">05</span>
+            </header>
+            <p class="skill-tile__note">Distributed storage · backup · high availability</p>
+            <ul class="chip-list">
+              <li>Ceph</li><li>Multi-site replication</li><li>Ceph RBD</li><li>Veeam</li><li>Inspur SAN</li><li>NFS / Samba</li><li>Pacemaker / Corosync</li><li>DRBD</li><li>RAID</li>
+            </ul>
+          </article>
+
+          <article class="skill-tile skill-tile--violet span-7">
+            <header class="skill-tile__head">
+              <span class="skill-tile__swatch" aria-hidden="true"></span>
+              <h3>Identity, Mail &amp; Collaboration</h3>
+              <span class="skill-tile__no">06</span>
+            </header>
+            <p class="skill-tile__note">Directory · high-availability mail · open-source collaboration</p>
+            <ul class="chip-list">
+              <li>Active Directory</li><li>ADFS</li><li>Exchange DAG</li><li>Trend Micro DDEI</li><li>ManageEngine MDM</li><li>Nextcloud</li><li>Collabora Online</li><li>Open-Xchange</li><li>Mailcow</li><li>Zimbra</li><li>Rspamd</li><li>SOGo</li><li>Z-Push</li><li>OpenDesk</li><li>3CX</li><li>Asterisk</li>
+            </ul>
+          </article>
+
+          <article class="skill-tile skill-tile--paper span-5">
+            <header class="skill-tile__head">
+              <span class="skill-tile__swatch" aria-hidden="true"></span>
+              <h3>Network, Cloud &amp; Systems</h3>
+              <span class="skill-tile__no">07</span>
+            </header>
+            <p class="skill-tile__note">Physical + virtual networking · public cloud · server OS</p>
+            <ul class="chip-list">
+              <li>Cisco / Inspur switches</li><li>MikroTik</li><li>OVS / OVN</li><li>Linux Bridge</li><li>NGINX</li><li>HAProxy</li><li>Alibaba Cloud (VPC, ECS, SLB, OSS, CFW)</li><li>Linux (RHEL, Ubuntu, Debian)</li><li>Windows Server</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────────── LOG ─────────────────────────────── -->
+    <section class="section log" id="log" aria-labelledby="log-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <div class="section-head__title">
+            <p class="section-kicker"><span>03</span> CHANGE LOG</p>
+            <h2 id="log-title">THREE YEARS OF<br><span class="text-blue">KEEPING THE LIGHTS ON.</span></h2>
+          </div>
+          <div class="section-head__aside">
+            <p>One team, one mission, a lot of production surface. Here is the short version of where I’ve been and how I work.</p>
+          </div>
+        </header>
+
+        <div class="log-grid">
+          <ol class="timeline">
+            <li class="timeline__item" data-reveal>
+              <div class="timeline__when"><span class="timeline__dot" aria-hidden="true"></span>SEP 2023 <span aria-hidden="true">→</span> PRESENT</div>
+              <div class="timeline__card">
+                <span class="timeline__flag">CURRENT ROLE</span>
+                <h3>Site Reliability Engineer</h3>
+                <p class="timeline__org">iVolve Technologies <span>·</span> Karachi, Pakistan</p>
+                <p>I design, secure, and operate enterprise infrastructure across network security, virtualization, Kubernetes, observability, storage, identity, and collaboration. My work sits between “it works on the diagram” and “it still works at 3 a.m.”</p>
+                <ul class="chip-list chip-list--dark">
+                  <li>Security</li><li>Cloud</li><li>Kubernetes</li><li>Observability</li><li>DR</li>
+                </ul>
+              </div>
+            </li>
+            <li class="timeline__item" data-reveal>
+              <div class="timeline__when"><span class="timeline__dot" aria-hidden="true"></span>EDUCATION</div>
+              <div class="timeline__card">
+                <span class="timeline__flag timeline__flag--blue">FOUNDATION</span>
+                <h3>B.E. Computer &amp; Information Systems (CIS)</h3>
+                <p class="timeline__org">NED University of Engineering &amp; Technology <span>·</span> Karachi, Pakistan</p>
+                <p>Computer and Information Systems engineering, with a focus on the systems, networks, and infrastructure that real organizations depend on.</p>
+              </div>
+            </li>
+          </ol>
+
+          <aside class="principles paint-panel" data-reveal aria-labelledby="principles-title">
+            <div class="paint-panel__bar">
+              <span>my_operating_principles.txt</span>
+              <span aria-hidden="true">_ □ ×</span>
+            </div>
+            <div class="paint-panel__body">
+              <h3 id="principles-title">How I work when prod is on fire.</h3>
+              <ol class="principles__list">
+                <li>
+                  <span class="principles__no">01</span>
+                  <div>
+                    <strong>Boring is a feature.</strong>
+                    <p>If a system needs heroics every week, it is not reliable yet. Document it, automate it, make it repeatable.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="principles__no">02</span>
+                  <div>
+                    <strong>Secure by default.</strong>
+                    <p>Every new service gets an identity, a rule set, a backup, and a way to show what it is doing.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="principles__no">03</span>
+                  <div>
+                    <strong>If it is not observed, it is not done.</strong>
+                    <p>Dashboards are nice. An alert that reaches the right person with the right context is better.</p>
+                  </div>
+                </li>
+              </ol>
+              <p class="paint-panel__sign">— Arham</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────────── CONTACT ─────────────────────────────── -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact__window paint-window" data-reveal>
+          <div class="paint-window__bar paint-window__bar--contact">
+            <span class="paint-window__icon" aria-hidden="true">
+              <svg viewBox="0 0 16 16" width="16" height="16"><rect x="1" y="3" width="14" height="10" fill="#F6F1E3" stroke="#131313" stroke-width="1.5"/><path d="m1.5 4 6.5 5 6.5-5" fill="none" stroke="#131313" stroke-width="1.5"/></svg>
+            </span>
+            <span class="paint-window__title">New_Opportunity.exe</span>
+            <span class="paint-window__meta">OPEN TO GOOD CONVERSATIONS</span>
+          </div>
+
+          <div class="contact__body">
+            <div class="contact__copy">
+              <p class="section-kicker section-kicker--ink"><span>04</span> OPEN A TICKET</p>
+              <h2 id="contact-title">GOT A SYSTEM THAT NEEDS TO <span class="contact__stamp">STAY UP?</span></h2>
+              <p class="contact__lede">I’m always happy to talk reliability, cloud, infrastructure security, or the unglamorous plumbing that keeps a business running. The fastest way to reach me is GitHub or the résumé below.</p>
+              <div class="contact__cta" id="contactCta">
+                <a class="btn btn--ink" href="https://github.com/M-Arham-Khan" target="_blank" rel="noopener" id="githubCta">Find me on GitHub <span aria-hidden="true">↗</span></a>
+                <a class="btn btn--paper" href="assets/docs/Muhammad-Arham-Khan-Resume.pdf" download>Download résumé <span aria-hidden="true">↓</span></a>
+              </div>
+              <p class="contact__location"><span aria-hidden="true">◎</span> Based in Karachi, Pakistan · <span id="availabilityText">Keeping production alive at iVolve Technologies</span></p>
+            </div>
+
+            <div class="terminal" aria-label="Quick profile in a terminal window">
+              <div class="terminal__bar">
+                <span class="terminal__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span>arham@reliability: ~</span>
+              </div>
+              <pre><span class="t-prompt">$</span> whoami
+Muhammad Arham Khan
+
+<span class="t-prompt">$</span> cat role.txt
+Site Reliability Engineer
+iVolve Technologies · Karachi
+
+<span class="t-prompt">$</span> uptime --human
+3+ years in production
+Still curious about how it breaks<span class="t-cursor" aria-hidden="true">▮</span></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <span class="brand__mark" aria-hidden="true">AK</span>
+        <div>
+          <strong>MUHAMMAD ARHAM KHAN</strong>
+          <p>Site Reliability Engineer · Karachi, PK</p>
+        </div>
+      </div>
+      <p class="site-footer__note">Hand-coded with Three.js, too much coffee, and zero page builders.<br>No trackers. No stock 3D models. No templates.</p>
+      <div class="site-footer__right">
+        <a href="#top" class="footer-link">Back to top <span aria-hidden="true">↑</span></a>
+        <p>© <span id="year">2026</span> Arham Khan · v1.0</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ─────────────────────────────── CASE FILE MODAL ─────────────────────────────── -->
+  <div class="file-modal" id="fileModal" hidden>
+    <div class="file-modal__backdrop" data-close-modal></div>
+    <div class="file-modal__window" id="fileModalWindow" role="dialog" aria-modal="true" aria-labelledby="modalTitle" tabindex="-1">
+      <div class="file-modal__bar">
+        <span class="file-modal__path" id="modalBarPath">C:\work\case-file.log</span>
+        <button class="file-modal__close" id="modalClose" type="button" data-close-modal aria-label="Close case file">CLOSE <span aria-hidden="true">✕</span></button>
+      </div>
+      <div class="file-modal__scroll" id="modalContent"></div>
+    </div>
+  </div>
+
+  <noscript>
+    <div class="noscript-note">The 3D rig and case-file pop-ups need JavaScript. The work, stack, experience, and résumé links above still work without it.</div>
+  </noscript>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

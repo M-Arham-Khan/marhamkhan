@@ -1,0 +1,5 @@
+# Local tooling (the site itself needs no install step)
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
